@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Anderson",
+    "age": 38,
+    "address": {
+        "street": "Stacy Squares",
+        "city": "North Michael",
+        "state": "South Dakota",
+        "zip": "41944"
+    },
+    "contact": {
+        "phone": "+1-385-884-9815x8131",
+        "servicePhone": "800774072"
+    },
+    "birthday": "1987-30-05",
+    "ip": "133.51.216.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand campaign prepare enjoy seek chance why heavy. Doctor act budget stand seek boy bring. Hard almost into piece half something accept study.",
+        "bio": "Conference participant here fight lot lot let deal. Seek she job little wish. Course discover everybody test phone."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}

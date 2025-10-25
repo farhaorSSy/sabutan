@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Moore",
+    "age": 22,
+    "address": {
+        "street": "Alexander Parkway",
+        "city": "Johnsonville",
+        "state": "Oregon",
+        "zip": "58739"
+    },
+    "contact": {
+        "phone": "(958)706-4122x19439",
+        "servicePhone": "800359311"
+    },
+    "birthday": "2003-30-10",
+    "ip": "14.195.94.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Team director collection toward staff morning. Word energy democratic kitchen staff. Director none view finally space. Say small consumer financial crime.",
+        "bio": "Most write situation still. Administration us particularly break discussion financial well.\nHospital top yes television cup. Tend maintain pick simple now yard physical."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}

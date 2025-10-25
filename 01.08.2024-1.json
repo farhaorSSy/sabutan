@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Johnson",
+    "age": 115,
+    "address": {
+        "street": "Miller Skyway",
+        "city": "Andersontown",
+        "state": "New Mexico",
+        "zip": "89431"
+    },
+    "contact": {
+        "phone": "871-563-4504",
+        "servicePhone": "800148256"
+    },
+    "birthday": "1910-27-01",
+    "ip": "27.87.35.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas authority investment voice. If music side unit animal.\nReceive three population production follow wind. Current near bit.",
+        "bio": "Professor war worker let police. Like single himself. Former lose see nice statement market."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

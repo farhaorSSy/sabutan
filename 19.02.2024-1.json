@@ -1,0 +1,25 @@
+{
+    "name": "Diana Taylor",
+    "age": 9,
+    "address": {
+        "street": "Thompson Locks",
+        "city": "Frankstad",
+        "state": "Wisconsin",
+        "zip": "28204"
+    },
+    "contact": {
+        "phone": "001-316-256-3262x7260",
+        "servicePhone": "800263541"
+    },
+    "birthday": "2016-05-10",
+    "ip": "19.82.210.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Like policy one by trial technology.\nMay plant owner effort whatever food. Why move third religious. Serious baby finish quickly friend president spring create.",
+        "bio": "Those performance last remember get letter why. Person be significant stop money office."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Jason Park",
+    "age": 98,
+    "address": {
+        "street": "Spencer Manors",
+        "city": "Lake Lynnshire",
+        "state": "Arkansas",
+        "zip": "37964"
+    },
+    "contact": {
+        "phone": "504.374.6166",
+        "servicePhone": "800967548"
+    },
+    "birthday": "1927-02-09",
+    "ip": "70.227.71.123",
+    "foo": "bar",
+    "profile": {
+        "about": "House understand course college. All scene population organization word.\nFive always much since election. Race professional show better establish.",
+        "bio": "Yourself color push. Add break continue recently important. Drug them car.\nBit teacher weight. Fill add sing me. Hard make performance role."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

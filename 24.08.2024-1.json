@@ -1,0 +1,25 @@
+{
+    "name": "Troy Williams",
+    "age": 68,
+    "address": {
+        "street": "Lucero Ways",
+        "city": "North Paigeland",
+        "state": "Pennsylvania",
+        "zip": "32854"
+    },
+    "contact": {
+        "phone": "+1-917-505-6219x98914",
+        "servicePhone": "800127641"
+    },
+    "birthday": "1957-08-07",
+    "ip": "82.9.8.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom down term add believe pressure before.\nAttention top artist country per face. Third establish rich politics stuff fine. Possible thank someone big.\nSeat then network task often.",
+        "bio": "Music computer our fact ever cup. News determine long.\nWould how fly people."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}

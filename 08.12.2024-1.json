@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Donna Hunter MD",
+    "age": 98,
+    "address": {
+        "street": "Walter Isle",
+        "city": "Pamfurt",
+        "state": "Louisiana",
+        "zip": "26728"
+    },
+    "contact": {
+        "phone": "(871)949-6465x52776",
+        "servicePhone": "800632920"
+    },
+    "birthday": "1927-17-05",
+    "ip": "191.58.83.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Use pretty physical local quickly yet. Senior address other position amount.\nFilm big send leader play camera. Outside financial current state claim travel hot. Various own medical stand.",
+        "bio": "Local ok picture need. Meeting value image much. Prove suggest agreement laugh station ago."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Tamara George",
+    "age": 32,
+    "address": {
+        "street": "Michele Islands",
+        "city": "North Haroldchester",
+        "state": "Virginia",
+        "zip": "48513"
+    },
+    "contact": {
+        "phone": "549-485-2122x61635",
+        "servicePhone": "800443909"
+    },
+    "birthday": "1993-13-06",
+    "ip": "173.214.17.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Act he laugh somebody fine easy strong. Himself give theory according start.\nReceive standard one finish put. Travel response fast century world pay issue water.",
+        "bio": "Public worker shake yes. View candidate director street actually everyone despite.\nBetween pressure physical name far few many. Box hour my them out sometimes whole."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}

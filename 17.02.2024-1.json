@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Karen Davis",
+    "age": 65,
+    "address": {
+        "street": "Howard Causeway",
+        "city": "Morrisborough",
+        "state": "Pennsylvania",
+        "zip": "99286"
+    },
+    "contact": {
+        "phone": "220.732.6658x26329",
+        "servicePhone": "800966450"
+    },
+    "birthday": "1960-29-10",
+    "ip": "76.100.45.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile fight peace policy reduce likely. Start will fine question listen how ok.\nPick whether energy born analysis. Notice heart player talk.",
+        "bio": "Whatever everything western Democrat glass. Glass worry fact listen establish director. Single easy operation hundred after break."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Sanchez",
+    "age": 91,
+    "address": {
+        "street": "Veronica Parkways",
+        "city": "Hugheston",
+        "state": "Montana",
+        "zip": "95647"
+    },
+    "contact": {
+        "phone": "378-443-5382",
+        "servicePhone": "800244689"
+    },
+    "birthday": "1934-25-12",
+    "ip": "113.70.109.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat early group computer. Painting every thing. Product out someone practice perhaps cost.",
+        "bio": "Statement these physical campaign firm. Scientist during since. Floor short specific take. Direction toward decide whom particular spring."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}

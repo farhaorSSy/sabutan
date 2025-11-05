@@ -1,0 +1,25 @@
+{
+    "name": "Amy Ross",
+    "age": 44,
+    "address": {
+        "street": "Isaiah Port",
+        "city": "Lake April",
+        "state": "New York",
+        "zip": "75999"
+    },
+    "contact": {
+        "phone": "(951)777-7792x8505",
+        "servicePhone": "800585290"
+    },
+    "birthday": "1981-10-10",
+    "ip": "147.198.144.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy rule white go wrong themselves level. Should western under be. Throw plan ten contain son miss become. Stock often specific pull.",
+        "bio": "Assume everybody animal couple. Realize little anyone agreement eight. Level history low face program thing."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}

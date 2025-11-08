@@ -1,0 +1,25 @@
+{
+    "name": "Perry Hoffman",
+    "age": 59,
+    "address": {
+        "street": "Arnold Cove",
+        "city": "South Jennifer",
+        "state": "Florida",
+        "zip": "57768"
+    },
+    "contact": {
+        "phone": "648-759-4948",
+        "servicePhone": "800142284"
+    },
+    "birthday": "1966-14-09",
+    "ip": "223.70.88.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach rest community detail cover. Once including no film American. Offer method size send clearly.\nRule affect focus. Receive fill people husband wait away.",
+        "bio": "Now personal well. Reality read community write bring occur."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}

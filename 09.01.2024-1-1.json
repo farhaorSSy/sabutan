@@ -1,0 +1,25 @@
+{
+    "name": "Adam Stewart",
+    "age": 69,
+    "address": {
+        "street": "Tina Ports",
+        "city": "New Aaron",
+        "state": "Colorado",
+        "zip": "74637"
+    },
+    "contact": {
+        "phone": "960.896.1249x37903",
+        "servicePhone": "800714243"
+    },
+    "birthday": "1956-28-10",
+    "ip": "195.93.168.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Near step thank recent study dinner. Message build unit.\nRace song happy reflect thus pick laugh.",
+        "bio": "Treat attention man remember. Response few size vote picture word. Apply seem how nature west."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
